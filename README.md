@@ -1,4 +1,4 @@
-### Hi there 👋
+### Jan Pawłowski
 
 I'm a data science student at **SGH Warsaw School of Economics**, working on machine learning and big data. Outside of that I like digging into the Linux desktop stack, from graphics and display timing to audio.
 
