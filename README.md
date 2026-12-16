@@ -9,7 +9,7 @@ I'm a data science student at **SGH Warsaw School of Economics**, working on mac
 - **[Telco churn prediction](https://github.com/janpavlova/Data-Mining-Capstone-Project)**: compared logistic regression, tree ensembles, LightGBM and neural nets, then built a customer risk-scoring tool (test ROC AUC 0.84).
 - **[Distributed anomaly detection](https://github.com/janpavlova/SGH-Big-Data-Autoencoder-Project)**: a Keras autoencoder scored at scale with PySpark `mapInPandas`, including robust thresholds and scalability tests.
 - **[Markov chains & Apriori](https://github.com/janpavlova/SGH-Big-Data-HW-Markov-Chain-and-Apriori)**: text generation and spam association rules implemented from scratch in PySpark.
-- **[DeepL document translator](https://github.com/janpavlova/deepl-document-translator)**: a small CLI for translating whole documents with the DeepL API.
+- **[przetarg.fyi](https://github.com/janpavlova/przetarg.fyi)**: a prototype of a map showing locations of public tenders.
 
 #### 🛠️ Open source
 
